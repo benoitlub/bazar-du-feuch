@@ -33,6 +33,26 @@ const kofiUrl = "https://ko-fi.com/feuchinstitut";
 
 export const projects: Project[] = [
   {
+    id: "chroniques-du-feuch",
+    title: "Chroniques du Feuch : Une fable sur la démesure",
+    description: "Quatre cousins divins grandissent parmi les mortels. Beni, futur dieu de la fête, transforme chaque occasion en célébration. Mais comment accepter que la fête s’arrête ?",
+    url: "https://www.amazon.fr/dp/B0HVQ38HNN",
+    emoji: "👁️",
+    category: "books",
+    status: "available",
+    actionLabel: "Voir sur Amazon",
+  },
+  {
+    id: "la-grammaire-du-reel",
+    title: "La Grammaire du réel",
+    description: "Une anomalie scientifique, une sphère ancienne et une mélodie d’enfance poussent Eugénie Troline à interroger les lois du réel. Dix-huit chapitres, deux sens de lecture.",
+    url: "https://www.amazon.fr/dp/B0HVQ7Z5BB",
+    emoji: "🔺",
+    category: "books",
+    status: "available",
+    actionLabel: "Voir sur Amazon",
+  },
+  {
     id: "terra",
     title: "TERRA",
     category: "books",
